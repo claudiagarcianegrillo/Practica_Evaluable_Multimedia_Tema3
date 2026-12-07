@@ -1,4 +1,4 @@
-package com.example.practicaevaluabletema2claudia
+package com.example.practicaevaluabletema3claudia
 
 import android.app.DatePickerDialog
 import android.os.Bundle
@@ -6,7 +6,7 @@ import android.view.View
 import android.widget.ArrayAdapter
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import com.example.practicaevaluabletema2claudia.databinding.ActivityConfiguracionBinding
+import com.example.practicaevaluabletema3claudia.databinding.ActivityConfiguracionBinding
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.cancel

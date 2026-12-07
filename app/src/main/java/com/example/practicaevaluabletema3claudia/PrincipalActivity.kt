@@ -1,16 +1,14 @@
-package com.example.practicaevaluabletema2claudia
+package com.example.practicaevaluabletema3claudia
 
 import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import com.example.practicaevaluabletema2claudia.databinding.ActivityPrincipalBinding
+import com.example.practicaevaluabletema3claudia.databinding.ActivityPrincipalBinding
 
 class PrincipalActivity : AppCompatActivity() {
 
     //Declaramos la variable para el View Binding
     private lateinit var binding: ActivityPrincipalBinding
-
-    //
     private var usuario: String? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,6 +34,12 @@ class PrincipalActivity : AppCompatActivity() {
 
         binding.btnDados.setOnClickListener {
             val intent = Intent(this, DadosActivity::class.java)
+            startActivity(intent)
+        }
+
+        // Botón que nos lleva a la pantalla de maquillaje
+        binding.btnMaquillaje.setOnClickListener {
+            val intent = Intent(this, MaquillajeActivity::class.java)
             startActivity(intent)
         }
 

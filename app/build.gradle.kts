@@ -8,7 +8,7 @@ android {
         viewBinding = true
     }
 
-    namespace = "com.example.practicaevaluabletema2claudia"
+    namespace = "com.example.practicaevaluabletema3claudia"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -47,4 +47,5 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
 }

@@ -1,11 +1,10 @@
-package com.example.practicaevaluabletema2claudia
+package com.example.practicaevaluabletema3claudia
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import com.example.practicaevaluabletema2claudia.PrincipalActivity
-import com.example.practicaevaluabletema2claudia.R
-import com.example.practicaevaluabletema2claudia.databinding.ActivityLoginBinding
+import com.example.practicaevaluabletema3claudia.R
+import com.example.practicaevaluabletema3claudia.databinding.ActivityLoginBinding
 
 class LoginActivity : AppCompatActivity() {
 

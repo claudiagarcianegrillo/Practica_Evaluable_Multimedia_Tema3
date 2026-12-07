@@ -52,4 +52,18 @@ los títulos y descripciones de las tarjetas -->
     <string name="error_nombre">Escribe tu nombre</string>
     <string name="config_guardada">Datos guardados</string>
 
+    <!-- Para el activity de maquillaje -->
+    <string name="btn_maquillaje">Ir a maquillaje</string>
+    <string name="titulo_dialogo_alta">Añadir maquillaje</string>
+    <string name="titulo_dialogo_edicion">Editar maquillaje</string>
+    <string name="titulo_dialogo_eliminar">Eliminar maquillaje</string>
+    <string name="hint_nombre_maquillaje">Nombre</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="campos_vacios">Rellena el nombre</string>
+    <string name="btn_anadir">Añadir maquillaje</string>
+    <string name="mensaje_eliminar">Seguro que quieres eliminar %1$s?</string>
+    <string name="btn_volver">Volver a Principal</string>
+
 </resources>

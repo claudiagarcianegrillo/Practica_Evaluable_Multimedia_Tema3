@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PracticaEvaluableTema2Claudia"
+rootProject.name = "PracticaEvaluableTema3Claudia"
 include(":app")

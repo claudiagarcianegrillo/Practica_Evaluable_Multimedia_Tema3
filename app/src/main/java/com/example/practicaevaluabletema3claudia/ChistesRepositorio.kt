@@ -1,4 +1,4 @@
-package com.example.practicaevaluabletema2claudia
+package com.example.practicaevaluabletema3claudia
 
 // Objeto con la lista de los 10 chistes
 // Al ser un object no hace falta crear ninguna instancia y se usa directamente con ChistesRepositorio.aleatorio()
